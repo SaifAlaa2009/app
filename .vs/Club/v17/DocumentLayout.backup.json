@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\activityy\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\controllers\\activityycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:controllers\\activityycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -75,10 +79,6 @@
       "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\activityy\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\activityy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -134,11 +134,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 13,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Delete.cshtml",
               "RelativeDocumentMoniker": "Views\\Registration\\Delete.cshtml",
@@ -151,7 +151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Registration\\Edit.cshtml",
@@ -164,7 +164,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Registration\\Create.cshtml",
@@ -177,7 +177,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Details.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Details.cshtml",
               "RelativeDocumentMoniker": "Views\\Registration\\Details.cshtml",
@@ -190,7 +190,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Registration\\Index.cshtml",
@@ -203,7 +203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "RegistrationController.cs",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\RegistrationController.cs",
               "RelativeDocumentMoniker": "Controllers\\RegistrationController.cs",
@@ -216,7 +216,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -229,7 +229,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
@@ -242,20 +242,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 0,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Delete.cshtml",
               "RelativeDocumentMoniker": "Views\\Activityy\\Delete.cshtml",
               "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Delete.cshtml",
               "RelativeToolTip": "Views\\Activityy\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-04-15T08:09:44.931Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Activityy\\Edit.cshtml",
@@ -281,12 +281,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Details.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Details.cshtml",
               "RelativeDocumentMoniker": "Views\\Activityy\\Details.cshtml",
-              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Details.cshtml*",
-              "RelativeToolTip": "Views\\Activityy\\Details.cshtml*",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Details.cshtml",
+              "RelativeToolTip": "Views\\Activityy\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-04-15T08:06:21.449Z",
@@ -294,7 +294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Activityy\\Index.cshtml",
@@ -307,7 +307,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ActivityyController.cs",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\ActivityyController.cs",
               "RelativeDocumentMoniker": "Controllers\\ActivityyController.cs",
@@ -333,7 +333,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Member\\Edit.cshtml",
@@ -346,7 +346,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Member\\Create.cshtml",
@@ -385,7 +385,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "MemberController.cs",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\MemberController.cs",
               "RelativeDocumentMoniker": "Controllers\\MemberController.cs",
@@ -424,7 +424,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ActivityRepo.cs",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Implementation\\ActivityRepo.cs",
               "RelativeDocumentMoniker": "Repo\\Implementation\\ActivityRepo.cs",
@@ -437,7 +437,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "IActivity.cs",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Interfaces\\IActivity.cs",
               "RelativeDocumentMoniker": "Repo\\Interfaces\\IActivity.cs",
@@ -489,7 +489,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "Registration.cs",
               "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\Registration.cs",
               "RelativeDocumentMoniker": "Models\\Registration.cs",

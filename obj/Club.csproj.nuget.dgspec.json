@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Club.csproj": {}
+    "D:\\New folder\\Project\\Club.csproj": {}
   },
   "projects": {
-    "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Club.csproj": {
+    "D:\\New folder\\Project\\Club.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Club.csproj",
+        "projectUniqueName": "D:\\New folder\\Project\\Club.csproj",
         "projectName": "Club",
-        "projectPath": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Club.csproj",
-        "packagesPath": "C:\\Users\\basel.muhammed\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\obj\\",
+        "projectPath": "D:\\New folder\\Project\\Club.csproj",
+        "packagesPath": "C:\\Users\\saif.alaa\\.nuget\\packages\\",
+        "outputPath": "D:\\New folder\\Project\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\basel.muhammed\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\saif.alaa\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
