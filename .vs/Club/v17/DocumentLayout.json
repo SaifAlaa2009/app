@@ -1,0 +1,547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\activityy\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\controllers\\activityycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:controllers\\activityycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\repo\\implementation\\activityrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:repo\\implementation\\activityrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\repo\\interfaces\\iactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:repo\\interfaces\\iactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\activityy\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\activityy\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\member\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\member\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\registration\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\registration\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\registration\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\registration\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\registration\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\registration\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\registration\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\registration\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\registration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\registration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\activityy\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\activityy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\activityy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\models\\activityy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:models\\activityy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\member\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\member\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\member\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\member\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\repo\\implementation\\registrationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:repo\\implementation\\registrationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\repo\\interfaces\\iregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:repo\\interfaces\\iregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\view model\\registrationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:view model\\registrationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\repo\\implementation\\memberrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:repo\\implementation\\memberrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\repo\\interfaces\\imember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:repo\\interfaces\\imember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|c:\\users\\basel.muhammed\\source\\repos\\club\\models\\my_appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538C512-293F-4A83-B8BF-18B070C66ADB}|Club.csproj|solutionrelative:models\\my_appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Registration\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Registration\\Delete.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T09:17:54.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Registration\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Registration\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T09:16:08.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Registration\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Create.cshtml",
+              "RelativeToolTip": "Views\\Registration\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T09:14:43.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Registration\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Details.cshtml",
+              "RelativeToolTip": "Views\\Registration\\Details.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T09:11:24.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Registration\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Registration\\Index.cshtml",
+              "RelativeToolTip": "Views\\Registration\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T09:10:15.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAcwEIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T08:28:02.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T08:11:59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCIAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T08:09:51.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Activityy\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Activityy\\Delete.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T08:09:44.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Activityy\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Activityy\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T08:09:05.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Activityy\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Create.cshtml",
+              "RelativeToolTip": "Views\\Activityy\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T08:07:49.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Activityy\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Details.cshtml",
+              "RelativeToolTip": "Views\\Activityy\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T08:06:21.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Activityy\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Activityy\\Index.cshtml",
+              "RelativeToolTip": "Views\\Activityy\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T08:04:15.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ActivityyController.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\ActivityyController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ActivityyController.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\ActivityyController.cs",
+              "RelativeToolTip": "Controllers\\ActivityyController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:59:17.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Member\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Member\\Delete.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:58:46.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Member\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Member\\Edit.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwBkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:58:05.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Member\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Create.cshtml",
+              "RelativeToolTip": "Views\\Member\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:57:09.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Member\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Details.cshtml",
+              "RelativeToolTip": "Views\\Member\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:56:17.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Member\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Views\\Member\\Index.cshtml",
+              "RelativeToolTip": "Views\\Member\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:55:16.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MemberController.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "Controllers\\MemberController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:50:37.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RegistrationRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Implementation\\RegistrationRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Implementation\\RegistrationRepo.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Implementation\\RegistrationRepo.cs",
+              "RelativeToolTip": "Repo\\Implementation\\RegistrationRepo.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:43:18.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Interfaces\\IRegistration.cs",
+              "RelativeDocumentMoniker": "Repo\\Interfaces\\IRegistration.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Interfaces\\IRegistration.cs",
+              "RelativeToolTip": "Repo\\Interfaces\\IRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:42:06.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ActivityRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Implementation\\ActivityRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Implementation\\ActivityRepo.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Implementation\\ActivityRepo.cs",
+              "RelativeToolTip": "Repo\\Implementation\\ActivityRepo.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:39:07.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IActivity.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Interfaces\\IActivity.cs",
+              "RelativeDocumentMoniker": "Repo\\Interfaces\\IActivity.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Interfaces\\IActivity.cs",
+              "RelativeToolTip": "Repo\\Interfaces\\IActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:37:25.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MemberRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Implementation\\MemberRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Implementation\\MemberRepo.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Implementation\\MemberRepo.cs",
+              "RelativeToolTip": "Repo\\Implementation\\MemberRepo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwB8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:33:54.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IMember.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Interfaces\\IMember.cs",
+              "RelativeDocumentMoniker": "Repo\\Interfaces\\IMember.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Repo\\Interfaces\\IMember.cs",
+              "RelativeToolTip": "Repo\\Interfaces\\IMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:32:32.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegistrationVM.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\View Model\\RegistrationVM.cs",
+              "RelativeDocumentMoniker": "View Model\\RegistrationVM.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\View Model\\RegistrationVM.cs",
+              "RelativeToolTip": "View Model\\RegistrationVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:29:33.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\Registration.cs",
+              "RelativeDocumentMoniker": "Models\\Registration.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\Registration.cs",
+              "RelativeToolTip": "Models\\Registration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:12:19.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "My_AppContext.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\My_AppContext.cs",
+              "RelativeDocumentMoniker": "Models\\My_AppContext.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\My_AppContext.cs",
+              "RelativeToolTip": "Models\\My_AppContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:13:15.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "Models\\Member.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\Member.cs",
+              "RelativeToolTip": "Models\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:09:56.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Activityy.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\Activityy.cs",
+              "RelativeDocumentMoniker": "Models\\Activityy.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Club\\Models\\Activityy.cs",
+              "RelativeToolTip": "Models\\Activityy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:09:05.864Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
